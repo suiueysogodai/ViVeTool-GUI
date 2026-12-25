@@ -1,12 +1,3 @@
-> [!CAUTION]
-> # DEPRECATION NOTICE
->
-> This Project is unfortunately deprecated due to number of colliding factors, like me having less Motivation and Time to work on ViVeTool GUI; and the State of Windows deterioating on a day to day basis, which made me switch away from Windows to Linux full time and permanently
->
-> While it hurts me to stop working on a Project that garnered this much attention and Stars, it is better to officially declare it deprecated and unmaintained, instead of just denying the facts
->
-> It was really fun working and gaining experience while developing ViVeTool GUI, if someone else wants to carry on with the Project feel free to create a GitHub Issue to discuss it
-
 ![GitHub all releases](https://img.shields.io/github/downloads/peterstrick/vivetool-gui/total)
 ![GitHub License](https://img.shields.io/github/license/peterstrick/vivetool-gui)
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/peterstrick/vivetool-gui)
